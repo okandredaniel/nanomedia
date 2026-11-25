@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.nanomedia.com.br" }],
+      "destination": "https://nanomedia.com.br/:path*",
+      "permanent": true
+    }
+  ]
+}
